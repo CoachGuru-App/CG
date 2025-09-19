@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://coachguru-app.github.io/CoachGuru/sitemap.xml
